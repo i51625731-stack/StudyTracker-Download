@@ -10,6 +10,11 @@ A study tracker that turns learning into a daily habit.
 
 Free · Works offline · Your data stays on your PC
 
+## What's new in 1.2
+
+- 🇷🇺 **Russian language**: switch it in Settings → Appearance
+- 📓 **Devlog in Russian**: news from development in both languages
+
 ## Download
 
 👉 [Download the latest version](../../releases/latest)
@@ -34,6 +39,22 @@ Some antivirus programs flag new unsigned apps by mistake. To fix it:
 **The app shows an error window**
 Please send the file `%APPDATA%\StudyTracker\error.log`
 to [@studytracker_app](https://www.instagram.com/studytracker_app/) on Instagram, or open an issue here on GitHub.
+## На русском
+
+StudyTracker помогает превратить учёбу в ежедневную привычку.
+
+- 🔥 **Серии**: занимайтесь каждый день и не дайте огоньку погаснуть
+- ❄️ **Заморозки**: пропустили день? Заморозка сохранит серию
+- 🏆 **12 достижений**: от «Первых шагов» до «Легенды учёбы»
+- 📊 **Статистика**: смотрите, на что уходит время
+- 🌐 **Русский и английский**: язык переключается в «Настройки → Оформление»
+
+Бесплатно · Работает без интернета · Данные хранятся на вашем компьютере
+
+👉 [Скачать последнюю версию](../../releases/latest) — Windows 10/11 (64-bit).
+Если Windows SmartScreen покажет предупреждение, нажмите **Подробнее → Выполнить в любом случае**.
+Уже установлен StudyTracker? Просто установите новую версию поверх — занятия, серия и достижения сохранятся.
+
 ---
 Made by **RedFox Studio** 🦊
 
