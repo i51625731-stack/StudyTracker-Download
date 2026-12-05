@@ -6,6 +6,7 @@ A study tracker that turns learning into a daily habit.
 - ❄️ **Streak freezes**: missed a day? A freeze saves your streak
 - 🏆 **12 achievements**: from First Steps to Study Legend
 - 📊 **Statistics**: see where your study time goes
+- 🌐 **English and Russian**: switch the language in Settings
 
 Free · Works offline · Your data stays on your PC
 

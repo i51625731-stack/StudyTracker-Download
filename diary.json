@@ -1,26 +1,42 @@
- [ {
-    "date": "2026-11-17",
-    "version": "1.2",
-    "title": "Russian is coming",
-    "text": "Work on version 1.2 has started. The first step is a Russian interface: the side menu already speaks Russian in the development build. Next come the language switch in Settings and the rest of the screens."
-  },
-
- {
-    "date": "2026-11-01",
-    "version": "1.1",
-    "title": "StudyTracker 1.1 is out",
-    "text": "Dark theme is here: switch it in Settings → Appearance, it applies instantly without a reload. This Devlog is new too — updates and plans will appear here. And there is a new Support section with links to GitHub, Instagram and TikTok. Thank you for studying with StudyTracker!"
-  },
-  {
-    "date": "2026-11-01",
-    "version": "1.1",
-    "title": "Dark theme is ready",
-    "text": "The dark theme is finished. You can switch it in Settings, and the app remembers your choice. It will arrive with version 1.1, together with this diary and a way to support the project."
-  },
-  {
-    "date": "2026-10-27",
-    "version": "1.0.2",
-    "title": "Version 1.0.2 is out",
-    "text": "Stronger password rules, clear error messages, a limit of 24 hours of study per day, and a better layout on large screens. Thanks to everyone who reported bugs!"
-  }
+[
+    {
+        "date": "2026-12-05",
+        "version": "1.2",
+        "title": "StudyTracker 1.2 speaks Russian",
+        "text": "Version 1.2 brings a full Russian interface. Switch the language in Settings → Appearance: every screen is translated, from the dashboard and statistics to achievements and this devlog. Numbers and dates follow Russian grammar too. Thank you for studying with StudyTracker!",
+        "title_ru": "StudyTracker 1.2 заговорил по-русски",
+        "text_ru": "В версии 1.2 появился полностью русский интерфейс. Переключите язык в «Настройки → Оформление»: переведены все экраны — от главной и статистики до достижений и этого дневника. Числа и даты тоже по правилам русского языка: 1 день, 2 дня, 5 дней. Спасибо, что учитесь со StudyTracker!"
+    },
+    {
+        "date": "2026-11-17",
+        "version": "1.2",
+        "title": "Russian is coming",
+        "text": "Work on version 1.2 has started. The first step is a Russian interface: the side menu already speaks Russian in the development build. Next come the language switch in Settings and the rest of the screens.",
+        "title_ru": "Русский уже в пути",
+        "text_ru": "Началась работа над версией 1.2. Первый шаг — русский интерфейс: боковое меню в версии для разработки уже говорит по-русски. Дальше — переключатель языка в настройках и остальные экраны."
+    },
+    {
+        "date": "2026-11-01",
+        "version": "1.1",
+        "title": "StudyTracker 1.1 is out",
+        "text": "Dark theme is here: switch it in Settings → Appearance, it applies instantly without a reload. This Devlog is new too — updates and plans will appear here. And there is a new Support section with links to GitHub, Instagram and TikTok. Thank you for studying with StudyTracker!",
+        "title_ru": "Вышел StudyTracker 1.1",
+        "text_ru": "Появилась тёмная тема: включите её в «Настройки → Оформление», она применяется сразу, без перезагрузки. Этот дневник разработчика тоже новый — здесь будут обновления и планы. А ещё появился раздел «Поддержать» со ссылками на GitHub, Instagram и TikTok. Спасибо, что учитесь со StudyTracker!"
+    },
+    {
+        "date": "2026-11-01",
+        "version": "1.1",
+        "title": "Dark theme is ready",
+        "text": "The dark theme is finished. You can switch it in Settings, and the app remembers your choice. It will arrive with version 1.1, together with this diary and a way to support the project.",
+        "title_ru": "Тёмная тема готова",
+        "text_ru": "Тёмная тема закончена. Её можно включить в настройках, и приложение запомнит ваш выбор. Она выйдет в версии 1.1 вместе с этим дневником и возможностью поддержать проект."
+    },
+    {
+        "date": "2026-10-27",
+        "version": "1.0.2",
+        "title": "Version 1.0.2 is out",
+        "text": "Stronger password rules, clear error messages, a limit of 24 hours of study per day, and a better layout on large screens. Thanks to everyone who reported bugs!",
+        "title_ru": "Вышла версия 1.0.2",
+        "text_ru": "Строже правила для паролей, понятные сообщения об ошибках, ограничение в 24 часа занятий в день и удобнее вёрстка на больших экранах. Спасибо всем, кто сообщал об ошибках!"
+    }
 ]
