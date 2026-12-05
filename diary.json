@@ -2,6 +2,14 @@
     {
         "date": "2026-12-05",
         "version": "1.2",
+        "title": "StudyTracker is coming to Android",
+        "text": "Next up: StudyTracker for Android phones and other mobile devices. Your streaks, freezes, achievements and statistics will be right in your pocket, in English and Russian. Follow this devlog and our Instagram and TikTok for news!",
+        "title_ru": "StudyTracker скоро на Android",
+        "text_ru": "Следующий шаг — StudyTracker для телефонов на Android и других мобильных устройств. Серии, заморозки, достижения и статистика будут всегда под рукой, на русском и английском. Следите за новостями в этом дневнике, а также в нашем Instagram и TikTok!"
+    },
+    {
+        "date": "2026-12-05",
+        "version": "1.2",
         "title": "StudyTracker 1.2 speaks Russian",
         "text": "Version 1.2 brings a full Russian interface. Switch the language in Settings → Appearance: every screen is translated, from the dashboard and statistics to achievements and this devlog. Numbers and dates follow Russian grammar too. Thank you for studying with StudyTracker!",
         "title_ru": "StudyTracker 1.2 заговорил по-русски",
