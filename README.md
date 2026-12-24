@@ -4,16 +4,20 @@ A study tracker that turns learning into a daily habit.
 
 - 🔥 **Daily streaks**: study every day and keep your flame alive
 - ❄️ **Streak freezes**: missed a day? A freeze saves your streak
-- 🏆 **12 achievements**: from First Steps to Study Legend
+- 🏆 **13 achievements**: from First Steps to Study Legend
 - 📊 **Statistics**: see where your study time goes
 - 🌐 **English and Russian**: switch the language in Settings
 
 Free · Works offline · Your data stays on your PC
 
-## What's new in 1.2
+## What's new in 1.3.1
 
-- 🇷🇺 **Russian language**: switch it in Settings → Appearance
-- 📓 **Devlog in Russian**: news from development in both languages
+- ❄️ **New Year look**: snow, a garland and a Santa hat until January 10
+- 🎄 **Your tree**: every 30 minutes of study adds a toy
+- 🎁 **14 gifts**: study and open one each day, December 25 to January 7
+- 🏃 **New Year Marathon**: study all 14 days for 100 💎 and an achievement
+- ✨ **Year in review**: from December 29 to January 10
+- 🎆 **January 1**: fireworks and a free streak freeze
 
 ## Download
 
@@ -45,7 +49,7 @@ StudyTracker помогает превратить учёбу в ежеднев�
 
 - 🔥 **Серии**: занимайтесь каждый день и не дайте огоньку погаснуть
 - ❄️ **Заморозки**: пропустили день? Заморозка сохранит серию
-- 🏆 **12 достижений**: от «Первых шагов» до «Легенды учёбы»
+- 🏆 **13 достижений**: от «Первых шагов» до «Легенды учёбы»
 - 📊 **Статистика**: смотрите, на что уходит время
 - 🌐 **Русский и английский**: язык переключается в «Настройки → Оформление»
 

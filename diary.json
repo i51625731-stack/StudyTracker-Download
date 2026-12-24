@@ -1,5 +1,13 @@
 [
     {
+        "date": "2026-12-24",
+        "version": "1.3.1",
+        "title": "The New Year update is here",
+        "text": "Version 1.3.1 is out. Snow falls in the app until January 10, and a tree grows on your Dashboard: every 30 minutes of study adds a toy. From December 25 to January 7 a gift waits for you every day: study and open it. Study all 14 days to earn 100 gems. From December 29 you can watch your year in review, and on January 1 come back for a free freeze. Happy New Year!",
+        "title_ru": "Новогоднее обновление уже здесь",
+        "text_ru": "Вышла версия 1.3.1. До 10 января в приложении идёт снег, а на Главной растёт ёлка: каждые 30 минут занятий добавляют игрушку. С 25 декабря по 7 января каждый день ждёт подарок: позанимайтесь и откройте его. Занятия все 14 дней принесут 100 кристаллов. С 29 декабря смотрите итоги своего года, а 1 января загляните за бесплатной заморозкой. С наступающим!"
+    },
+    {
         "date": "2026-12-05",
         "version": "1.2",
         "title": "StudyTracker is coming to Android",
